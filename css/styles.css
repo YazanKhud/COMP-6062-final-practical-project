@@ -1,0 +1,65 @@
+body{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.app {
+  background-color: #1e1e1e;
+  color: #f8f9fa;
+  border-radius: 20px;
+  box-shadow: 5px 5px 5px black;
+  border: 1px solid #343a40;
+  margin: 15px;
+  padding: 10px;
+  text-align: center;
+}
+.avatar{
+  border-radius: 50%;
+  margin: 10px;
+  border: 2px solid #e0e0e0;
+}
+p{
+  font-size: 20px;
+  margin: auto;
+}
+label{
+  font-size: 20px;
+  text-align: left;
+}
+h2{
+  text-align: center;
+}
+h3{
+  text-align: center;
+}
+#userWord{
+  font-size: 20px;
+  font-style: italic;
+  text-align: left;
+}
+#userWordPhonetic{
+  font-family:'Times New Roman', Times, serif;
+  font-size: 20px;
+  font-style: italic;
+  text-align: left;
+
+}
+#userWordDefinition{
+  font-size: 20px;
+  text-align: left;
+}
+h1{
+  text-align: center;
+  margin: 15px;
+  padding: 15px;
+  border-bottom: 1px solid grey;
+}
+footer{
+  text-align: center;
+  margin-top: 10px;
+}
+@media (max-width: 769px) {
+  body{
+      font-size: 15px;
+  }
+
+}
